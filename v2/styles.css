@@ -84,16 +84,11 @@ html.menu-open { overflow: hidden; }
 .hero__links { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 22px; }
 .hero__links a:hover { color: var(--accent-hi); }
 
-/* ---------- Name marquee with stacked photo cards ---------- */
-.band { position: relative; height: clamp(360px, 44vw, 560px); display: grid; place-items: center; overflow: hidden; }
-.band__track { position: absolute; left: 0; top: 50%; translate: 0 -50%; display: flex; align-items: center; gap: 36px; width: max-content; animation: marquee 40s linear infinite; font-size: clamp(56px, 8vw, 120px); font-weight: 700; color: #3a3d3d; white-space: nowrap; }
+/* ---------- Name marquee ---------- */
+.band { position: relative; overflow: hidden; padding: clamp(14px, 2vw, 22px) 0; border-block: 1px solid rgba(52, 211, 153, .14); }
+.band__track { display: flex; align-items: center; gap: 28px; width: max-content; animation: marquee 40s linear infinite; font-size: clamp(32px, 4.5vw, 64px); font-weight: 700; line-height: 1; color: #3a3d3d; white-space: nowrap; }
 .band__track b { color: var(--accent); font-size: .55em; }
 @keyframes marquee { to { transform: translateX(-50%); } }
-.band__cards { position: relative; width: clamp(200px, 22vw, 300px); aspect-ratio: 3 / 4; }
-.band__cards .photo-slot { position: absolute; inset: 0; border-radius: 14px; }
-.photo-slot--back { rotate: -18deg; translate: -14% 6%; background: #0d3d33; }
-.photo-slot--mid { rotate: -10deg; translate: -7% 3%; background: #e8eaea; opacity: .9; }
-.photo-slot--front { rotate: 8deg; border-style: solid; box-shadow: 0 30px 60px -20px rgba(0, 0, 0, .7); }
 
 /* ---------- About ---------- */
 .about { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 7vw, 100px); align-items: start; }
