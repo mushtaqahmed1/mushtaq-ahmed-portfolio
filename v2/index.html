@@ -123,29 +123,21 @@
     <!-- ABOUT: SKILLS ACCORDION + STATS -->
     <section class="section" id="about">
       <div class="container">
-        <div class="about">
-          <div class="about__skills" data-reveal>
-            <p class="label">//Skills</p>
-            <details class="acc" name="skills" open><summary>Microsoft Fabric</summary><ul class="tags"><li>Data Factory Pipelines</li><li>Dataflow Gen2</li><li>Fabric Notebooks</li><li>Fabric Warehouse</li><li>Lakehouse</li><li>OneLake</li><li>Delta Lake</li></ul></details>
-            <details class="acc" name="skills"><summary>SAS</summary><ul class="tags"><li>Base SAS</li><li>SAS Macro Language</li><li>PROC SQL</li><li>PROC PYTHON</li><li>SAS Data Integration Studio</li><li>SAS Viya</li><li>SAS Enterprise Guide</li><li>SAS Flow Manager</li></ul></details>
-            <details class="acc" name="skills"><summary>Azure &amp; Integration</summary><ul class="tags"><li>Azure Data Factory</li><li>Azure Data Lake Storage Gen2</li><li>Azure Blob Storage</li><li>Azure SQL Database</li><li>SSIS</li><li>Denodo Data Virtualization</li><li>Pentaho</li><li>Snowflake</li></ul></details>
-            <details class="acc" name="skills"><summary>Databases &amp; Modelling</summary><ul class="tags"><li>SQL Server</li><li>PostgreSQL</li><li>IBM Db2</li><li>Amazon Redshift</li><li>Enterprise Data Warehouse (EDW)</li><li>Data Marts</li><li>Star &amp; Snowflake Schemas</li><li>erwin Data Modeler</li></ul></details>
-            <details class="acc" name="skills"><summary>Languages</summary><ul class="tags"><li>SQL</li><li>T-SQL</li><li>Python</li><li>PowerShell</li><li>Unix Shell Scripting</li><li>XML</li><li>JSON</li></ul></details>
-            <details class="acc" name="skills"><summary>BI &amp; Semantic Models</summary><ul class="tags"><li>Power BI</li><li>Semantic Models</li><li>DAX</li><li>Power Query (M)</li><li>SSRS</li></ul></details>
-            <details class="acc" name="skills"><summary>Data Quality &amp; Governance</summary><ul class="tags"><li>Data Profiling</li><li>Data Reconciliation</li><li>Checksum Validation</li><li>Master Data Management (MDM)</li><li>Data Lineage</li><li>Source-to-Target Mapping</li></ul></details>
-            <details class="acc" name="skills"><summary>AI &amp; DevOps</summary><ul class="tags"><li>GitHub Copilot</li><li>Generative AI</li><li>LangChain</li><li>FastAPI</li><li>CI/CD</li><li>Fabric Deployment Pipelines</li><li>Team Foundation Server (TFS)</li><li>Jira</li><li>Agile / Scrum</li></ul></details>
-          </div>
-          <div class="about__text" data-reveal>
-            <p>I'm a Microsoft Certified Fabric Data Engineer and SAS developer who designs and builds the data pipelines behind regulatory reporting, AML and financial crime monitoring, and executive analytics. Reliable ETL, well-modelled data, and numbers the business can trust.</p>
+        <div class="v5top">
+          <div class="sk-intro" data-reveal>
+            <p class="label">//About</p>
+            <p class="sk-lead">I'm a Microsoft Certified Fabric Data Engineer and SAS developer who designs and builds the data pipelines behind regulatory reporting, AML and financial crime monitoring, and executive analytics. Reliable ETL, well-modelled data, and numbers the business can trust.</p>
             <a href="#contact" class="btn">Get in touch</a>
           </div>
-        </div>
-        <ul class="stats">
+        <ul class="v2__stats">
           <li data-reveal><strong data-count="7">7</strong><span>Years in data engineering</span></li>
           <li data-reveal><strong data-count="99.5" data-decimals="1" data-suffix="%">99.5%</strong><span>SLA compliance</span></li>
           <li data-reveal><strong data-count="45" data-prefix="−" data-suffix="%">−45%</strong><span>Production defects</span></li>
           <li data-reveal><strong data-count="20" data-suffix="M+">20M+</strong><span>Records per batch cycle</span></li>
         </ul>
+        </div>
+        <p class="label">//Skills</p>
+        <ul class="v5" data-reveal><li><span class="v5__n">01</span><h3>Microsoft Fabric</h3><p>Data Factory Pipelines · Dataflow Gen2 · Fabric Notebooks · Fabric Warehouse · Lakehouse · OneLake · Delta Lake</p></li><li><span class="v5__n">02</span><h3>SAS</h3><p>Base SAS · SAS Macro Language · PROC SQL · PROC PYTHON · SAS Data Integration Studio · SAS Viya · SAS Enterprise Guide · SAS Flow Manager</p></li><li><span class="v5__n">03</span><h3>Azure &amp; Integration</h3><p>Azure Data Factory · Azure Data Lake Storage Gen2 · Azure Blob Storage · Azure SQL Database · SSIS · Denodo Data Virtualization · Pentaho · Snowflake</p></li><li><span class="v5__n">04</span><h3>Databases &amp; Modelling</h3><p>SQL Server · PostgreSQL · IBM Db2 · Amazon Redshift · Enterprise Data Warehouse (EDW) · Data Marts · Star &amp; Snowflake Schemas · erwin Data Modeler</p></li><li><span class="v5__n">05</span><h3>Languages</h3><p>SQL · T-SQL · Python · PowerShell · Unix Shell Scripting · XML · JSON</p></li><li><span class="v5__n">06</span><h3>BI &amp; Semantic Models</h3><p>Power BI · Semantic Models · DAX · Power Query (M) · SSRS</p></li><li><span class="v5__n">07</span><h3>Data Quality &amp; Governance</h3><p>Data Profiling · Data Reconciliation · Checksum Validation · Master Data Management (MDM) · Data Lineage · Source-to-Target Mapping</p></li><li><span class="v5__n">08</span><h3>AI &amp; DevOps</h3><p>GitHub Copilot · Generative AI · LangChain · FastAPI · CI/CD · Fabric Deployment Pipelines · Team Foundation Server (TFS) · Jira · Agile / Scrum</p></li></ul>
       </div>
     </section>
 
@@ -333,8 +325,9 @@
       <div class="footer__grid">
         <div class="footer__intro">
           <p>Looking for a reliable Microsoft Fabric, SAS or ETL developer to move, modernize or make sense of your data? Let's talk.</p>
-          <!-- Photo spot: drop an <img> inside this element later -->
-          <div class="photo-slot footer__photo" aria-hidden="true"></div>
+          <div class="photo-slot footer__photo">
+            <img src="photos/mushtaq-hero.webp" alt="Mushtaq Ahmed in a navy double-breasted suit" width="540" height="720" loading="lazy">
+          </div>
         </div>
         <div class="footer__cols">
           <div><h2 class="footer__h">Quick links</h2><a href="#top">Home</a><a href="#about">About</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#education">Education</a></div>
