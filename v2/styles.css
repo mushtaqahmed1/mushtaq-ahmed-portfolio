@@ -288,3 +288,35 @@ html.has-drawer { overflow: hidden; }
 .v5 p { margin: 0; color: var(--muted); font-size: 15px; }
 @media (max-width: 900px) { .v5top { grid-template-columns: 1fr; } .v5 li { grid-template-columns: 40px 1fr; } .v5 p { grid-column: 2; } }
 .sk-intro .btn { justify-self: start; }
+
+/* ---------- Work cards: details inside the card ---------- */
+.case--in .case__visual { justify-content: space-between; aspect-ratio: auto; min-height: clamp(420px, 34vw, 480px); gap: 28px; padding: 26px 28px 28px; }
+.case--in .case__top { display: flex; flex-direction: column; gap: 8px; padding-top: 52px; }
+.case--in .case__visual .case__tag { top: 0; left: 0; }
+.case--in .case__top { position: relative; }
+.case--in .case__year { top: 2px; right: 0; }
+.case--in .case__visual strong { font-size: clamp(48px, 5vw, 76px); }
+.case--in .case__body { max-width: calc(100% - 60px); }
+.case--in .case__body h3 { font-size: clamp(19px, 1.6vw, 23px); font-weight: 600; margin-bottom: 8px; }
+.case--in .case__body p { color: #c8cccc; font-size: 14px; margin-bottom: 14px; }
+.case--in .case__body .tags { margin-bottom: 14px; }
+.case--in .case__visual::after { right: 22px; bottom: 22px; }
+
+/* ---------- Education: text over the bottom left of the picture ---------- */
+.edu__card .edu__logo { position: relative; display: block; aspect-ratio: 16 / 10; padding: clamp(20px, 2.4vw, 32px); margin-bottom: 0; overflow: hidden; }
+.edu__card .edu__logo img { position: absolute; top: 34%; left: 50%; translate: -50% -50%; max-height: 30%; max-width: 46%; }
+.edu__text { position: absolute; left: clamp(20px, 2.4vw, 32px); right: clamp(20px, 2.4vw, 32px); bottom: clamp(20px, 2.4vw, 32px); color: #0f1b1b; }
+.edu__text .edu__meta { color: #4a5555; margin-bottom: 8px; }
+.edu__text .tag { background: rgba(5, 150, 105, .14); color: #047857; }
+.edu__card .edu__text h3 { color: #0f1b1b; font-size: clamp(16px, 1.4vw, 19px); }
+.edu__card .edu__text p:last-child { color: #4a5555; }
+@media (max-width: 640px) {
+  .edu__card .edu__logo { display: flex; flex-direction: column; aspect-ratio: auto; min-height: 260px; }
+  .edu__card .edu__logo img { position: static; translate: none; align-self: center; max-height: 56px; max-width: 60%; margin: 18px 0 auto; }
+  .edu__text { position: static; margin-top: 36px; }
+  .case--in .case__body { max-width: 100%; }
+  .case--in .case__body .case__more { display: inline-block; margin-top: 4px; }
+  .case--in .case__visual { min-height: 0; }
+  .case--in .case__visual::after { display: none; }
+  .work { gap: 24px; }
+}
