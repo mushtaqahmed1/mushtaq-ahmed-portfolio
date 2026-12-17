@@ -323,3 +323,12 @@ html.has-drawer { overflow: hidden; }
   .case--in .case__visual::after { display: none; }
   .work { gap: 24px; }
 }
+
+/* ---------- Skills: layout B ---------- */
+.sb { display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(28px, 5vw, 64px); border-top: 1px solid var(--line); }
+.sb li { display: grid; grid-template-columns: 30px 1fr; column-gap: 10px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.sb span { color: var(--accent-hi); font-size: 12px; padding-top: 3px; }
+.sb h3 { margin: 0 0 4px; font-size: 15.5px; }
+.sb p { grid-column: 2; margin: 0; color: var(--muted); font-size: 13.5px; line-height: 1.55; }
+@media (max-width: 760px) { .sb { grid-template-columns: 1fr; } }
+.label__hint { color: var(--muted); }
