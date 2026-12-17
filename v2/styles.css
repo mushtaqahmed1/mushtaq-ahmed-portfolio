@@ -128,7 +128,7 @@ html.menu-open { overflow: hidden; }
 .case--wide { display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(28px, 5vw, 64px); align-items: center; }
 .case--wide .case__visual { grid-row: 1 / span 6; margin-bottom: 0; aspect-ratio: 16 / 9; }
 .case--wide > :not(.case__visual) { grid-column: 2; }
-@media (max-width: 900px) { .case--wide { grid-template-columns: 1fr; } .case--wide .case__visual { grid-row: auto; margin-bottom: 22px; } .case--wide > :not(.case__visual) { grid-column: 1; } }
+@media (max-width: 900px) { .case--wide { grid-template-columns: 1fr; } .case--wide .case__visual { grid-row: auto; margin-bottom: 22px; aspect-ratio: 16 / 11; } .case--wide > :not(.case__visual) { grid-column: 1; } }
 
 /* ---------- Certifications: visual + service accordion ---------- */
 .certs { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(28px, 6vw, 80px); align-items: start; }
