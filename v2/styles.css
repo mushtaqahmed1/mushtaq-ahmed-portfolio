@@ -36,10 +36,10 @@ h1, h2, h3, p { margin: 0; }
 
 /* ---------- Shared pieces ---------- */
 .label { color: var(--accent-hi); font-size: 14px; margin-bottom: 18px; }
-.head { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: start; }
-.head .label { margin: 8px 0 0; }
-.head h2 { font-size: clamp(30px, 3.6vw, 48px); font-weight: 600; line-height: 1.1; letter-spacing: -.01em; }
-.rule { position: relative; display: flex; justify-content: space-between; align-items: center; margin: 28px 0 40px; color: var(--accent-hi); font-size: 13px; }
+.head { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: baseline; }
+.head .label { margin: 0; }
+.head h2 { white-space: nowrap; font-size: clamp(24px, 2.5vw, 34px); font-weight: 600; line-height: 1.1; letter-spacing: -.01em; }
+.rule { position: relative; display: flex; justify-content: space-between; align-items: center; margin: 20px 0 32px; color: var(--accent-hi); font-size: 13px; }
 .rule::before { content: ""; position: absolute; left: 22px; right: 18px; top: 50%; height: 1px; background: linear-gradient(90deg, var(--accent), rgba(52, 211, 153, .25)); }
 .btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 28px; border-radius: 999px; background: var(--accent); color: #fff; font-weight: 600; font-size: 15px; transition: background .3s, translate .3s var(--ease); }
 .btn:hover { background: #047857; translate: 0 -2px; }
@@ -336,7 +336,6 @@ html.has-drawer { overflow: hidden; }
 /* ---------- Tool logo ticker under the Skills label ---------- */
 .tools { overflow: hidden; margin: 4px 0 8px; padding: 12px 0; mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
 .tools__track { display: flex; width: max-content; animation: tools 34s linear infinite; }
-.tools:hover .tools__track { animation-play-state: paused; }
 .tools ul { display: flex; align-items: center; gap: clamp(28px, 3.4vw, 44px); padding-right: clamp(28px, 3.4vw, 44px); }
 .tools li { display: flex; align-items: center; gap: 10px; white-space: nowrap; font-size: 14px; font-weight: 500; color: #b9bfbf; opacity: .85; transition: opacity .3s, color .3s; }
 .tools li:hover { opacity: 1; color: #fff; }
@@ -345,3 +344,4 @@ html.has-drawer { overflow: hidden; }
 @keyframes tools { to { transform: translateX(-50%); } }
 @media (max-width: 640px) { .tools img { width: 22px; height: 22px; } .tools li { font-size: 13px; } }
 @media (prefers-reduced-motion: reduce) { .tools__track { animation: none; } }
+@media (max-width: 640px) { .head h2 { white-space: normal; } }
